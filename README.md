@@ -23,17 +23,20 @@
 
 | Version LibreOffice   | LOffice cv 1.x |
 |-----------------------|----------------|
-| <= 5.3                | ✗ Unsupported |
-| 5.4                   | ✓ Supported   |
-| 6.0 / 6.1 / 6.2 / 6.3 | ✓ Supported   |
+| <= 5.3                | ✗ Unsupported  |
+| 5.4                   | ✓ Supported    |
+| 6.0 / 6.1 / 6.2 / 6.3 | ✓ Supported    |
+| 25.8.7.3              | ✓ Supported    |
 
 # Installation
 
-* [Download the loffice-cv.ott](https://github.com/noelma/loffice-color/releases/latest/download/loffice-color.oxt) file.
+* [Download the loffice-cv.ott](https://github.com/noelma/loffice-cv/releases/latest/download/loffice-cv.ott) file.
 * Open LibreOffice,
-* Click `File` > `Templates`> `Open Template…` in the menu bar,
-* Select the file to download and click `Open`.
+* For :
+  * Old LibreOffice : Click `File` > `Templates`> `Open Template…` in the menu bar,
+  * Recent LibreOffice : Click `File` > `Open...` > Filter files with `.ott` extension (ODS Text Template)
+* Select the file you previously downloaded and click `Open`.
 
 # License
 
-LOffice CV is under MIT license. See the [license file](https://github.com/noelma/loffice-cv/blob/master/LICENSE) for more information.
+LOffice CV is under GPL v2.0 license. See the [license file](https://github.com/noelma/loffice-cv/blob/master/LICENSE) for more information.
