@@ -35,7 +35,7 @@
 * For :
   * Old LibreOffice : Click `File` > `Templates`> `Open Template…` in the menu bar,
   * Recent LibreOffice : Click `File` > `Open...` > Filter files with `.ott` extension (ODS Text Template)
-* Select the file to download and click `Open`.
+* Select the file you previously downloaded and click `Open`.
 
 # License
 
